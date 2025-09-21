@@ -1,0 +1,23 @@
+{
+  "name": "synapta-server",
+  "version": "1.0.0",
+  "description": "Servidor Node/Express para o app Celebra",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "node",
+    "api",
+    "cordova"
+  ],
+  "author": "Livian",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "node-fetch": "^2.7.0"
+  }
+}
